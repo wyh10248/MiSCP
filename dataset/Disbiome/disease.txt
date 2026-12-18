@@ -1,0 +1,355 @@
+Autism
+Multiple Sclerosis
+Crohn's Disease
+Ulcerative Colitis
+Irritable Bowel Syndrome
+Cirrhosis
+Type 2 Diabetes
+Obesity
+Pouchitis
+Short Bowel Syndrome
+Acquired Immunodeficiency Syndrome
+Laryngeal carcinoma
+Psoriasis
+Cystic Fibrosis
+Chronic Obstructive Pulmonary Disease
+Colorectal cancer
+Inflammatory Bowel Disease
+Major depressive disorder
+Bipolar disorder
+Chronic fatigue syndrome
+Parkinson's Disease
+Alzheimer's Disease
+Infective colitis
+Atherosclerosis
+Aggressive periodontitis
+Type 1 Diabetes
+Esophageal cancer
+Acute skin abscess
+Necrotizing enterocolitis
+Caries
+Atopy
+Familial adenomatous polyposis
+Allergy
+"Celiac Disease, Coaliac disease"
+Ankylosing spondylitis
+Atopic eczema
+HIV infection
+Systemic sclerosis
+Primary sclerosing cholangitis
+Preeclamsia
+Pulmonary tubercolosis
+Juvenile idiopathic arthritis
+Behcet's Disease
+Sjogren's syndrome
+Autoimmune hepatitis
+Hepatitis B
+Aphthous ulcer
+Pancreatic cancer
+Tuberculosis
+Recurrent tonsillitis
+Atopic dermatitis
+Bacterial vaginosis
+Cervical cancer
+Asthma
+Rheumatoid Arthritis
+Periodontal disease
+Blepharitis
+Chronic Rhinosinusitis
+Conjunctival scarring
+Oral lichen planus
+Heart failure
+Refractory celiac disease
+Interstitial cystitis
+Coronary artery disease
+Juvenile Idiopathic Arthritis
+Preterm birth
+Polycystic Ovary Syndrome
+Trachoma
+Colon adenomas
+Gestational diabetes
+Primary Open-Angle Glaucoma
+Barrett's oesophagus
+Megaesophagus
+Pneumonia
+Cutaneous burn
+Exacerbations of idiopathic pulmonary fibrosis
+Head/Neck cancer
+Hypertension
+Halitosis
+Rectal Carcinoma
+Dandruff
+Viral Diarrhea
+HIV-infected pneumonia
+Pervasive developmental disorder NOS
+Macular degeneration
+Spondyloarthritis
+Systemic lupus erythematosus
+Transient Ischemic Attack
+Denture Stomatitis
+Spinal cord injury
+Osmotic diarrhea
+Reflux esophagitis
+Inactive Crohn's Disease
+Endometrial cancer
+Infantile eczema
+Granulomatous mastitis
+severe skin and soft tissue infection
+Coronary Heart Disease
+Acne
+Vitiligo
+Appendicitis
+Gastro-oesophageal reflux disease
+Constipation
+Disease-free 
+Chronic Rhinosinusitis with asthma
+Chronic Rhinosinusitis with cystic fibrosis
+Postmenopausal
+Aphthous stomatitis
+Primary sclerosing cholangitis-IBD
+Oral cancer
+Psoriatic Arthritis
+Chronic lung disease
+Cardiovascular disease
+Clostridium difficile associated disease
+Botulism
+Idiopathic Pulmonary Fibrosis
+Rett Syndrome
+Gingivitis
+Chronic prostatitis / Chronic pelvic pain syndrome
+Kidney stone
+Eosinophilic esophagitis
+Chronic kidney disease
+Chagas' disease
+periodontitis
+Anorexia Nervosa
+Kawasaki disease
+Rhinovirus infection
+Non alcoholic steatohepatitis
+Pancreatitis
+Non-alcoholic fatty liver disease
+Ascites
+Opisthorchis felineus infection
+Helicobacter pylori infection
+Primary biliary cirrhosis
+Liver fibrosis
+Hepatic encephalopathy
+Alcoholism
+Gastroenteritis
+Primary biliary cholangitis
+Amyotrophic lateral sclerosis
+Hashimoto's thyroiditis
+Cirrhosis with pneumonia
+Hepatitis C
+Functional dyspepsia
+Liver transplant
+Schizophrenia
+Atrophic gastritis
+Cervicitis
+Smoking
+Pregnancy
+Idiopathic infertility
+Trichomonas vaginalis infection
+Human papilloma virus infection
+Nongonococcal urethritis
+Vulvar vestibulitis syndrome
+Hyperthyroidism
+Idiopathic REM Sleep Behavior Disorder
+T2D with hypertension
+T2D with hyperlipidemia
+T2D with hypertension and hyperlipidemia
+Bullous pemphigoid
+Otitis Media
+Hirschsprung-associated enterocolitis
+Hutchinson-Gilford progeria syndrome
+Henoch-Schoenlein purpura
+Prediabetes
+Chlamydia
+Enthesitis-related arthritis 
+Chronic alcoholic pancreatitis
+Alcoholic hepatitis
+Autism spectrum disorders
+Idiopathic nephrotic syndrome
+Diverticular disease
+Neuromyelitis optica
+Azoospermia
+Hyperlipidemia
+Shiga Toxin-producing E. coli infection
+Gastric carcinoma
+COPD Exacerbation
+Sickle cell disease
+Protracted bacterial bronchitis
+Reactive arthritis
+Seminal hyperviscosity
+Oligoasthenoteratozoospermia
+Allergic asthma
+Budd-Chiari syndrome
+Atopic wheeze
+Prostate cancer
+Multiple system atrophy
+Autoimmune polyendocrine syndrome type 1
+Attention Deficit Hyperactivity Disorder
+Hepatocellular cancer
+Oral potentially malignant disorder
+Viral respiratory tract infection
+Hirschsprung's disease
+Oral leukoplakia
+Urgency urinary incontinence
+Pelvic inflammatory disease
+Neuropathic bladder
+Uveitits
+Granulomatosis with polyangiitis
+Overactive bladder
+Cytolytic vaginosis
+Maturity-onset diabetes of the young 2
+Stomach cancer
+Small intestine neoplasm
+Arsenic exposure
+Myasthenia gravis
+Osteoarthritis
+Lung cancer
+Clonorchis sinensis infection
+Severe fever with thrombocytopenia syndrome
+Breast cancer
+Bronchiectasis
+Graves' disease
+Wilson's Disease
+Sensitive scalp
+Microscopic colitis
+Bronchiolitis
+Intestinal metaplasia
+Keratitis
+Late-onset Sepsis
+"Hand, foot and mouth disease"
+Infant colic
+Tetratricopeptide repeat domain 7A deficiency
+X-linked inhibitor of apoptosis deficiency
+Chronic granulomatous disease
+Cardiac valve calcification
+Adolescent idiopathic scoliosis
+Aerobic vaginitis
+Palmoplantar pustulosis
+Drug-resistant Epilepsy
+Primary liver cancer
+Anovulation
+Cleft palate
+Graves' orbitopathy
+Obstructive sleep apnea-hypopnea syndrome
+Silicosis
+Urolithiasis
+Endometriosis
+Urogenital Schistosomiasis
+Clostridium difficile infection
+Cervical intraneoplasia
+Influenza A
+Recurrent miscarriage
+Thyroid carcinoma
+H7N9
+Cholestasis
+Undernourishment
+Invasive pneumococcal disease
+Chronic rhinosinusitis with nasal polyps
+Alcoholic cirrhosis
+Alopecia areata
+Sicca syndrome
+Tongue cancer
+Giardia intestinalis infection
+Glycogen storage disease
+Frailty
+Metabolic syndrome
+Pancreatic head cancer
+Hepatitis B associated liver failure
+Bladder cancer
+Kostmann syndrome
+Diarrhea
+Seborrheic dermatitis
+Edentulism
+Generalized anxiety disorder
+Chronic ocular graft-versus-host disease
+Pediculosis
+Rosacea
+Familial Mediterranean fever
+AA amyloidosis
+Mucosa-associated lymphoid tissue lymphoma
+Fibromyalgia
+Chronic liver disease
+Colon polyps
+Collagenous colitis
+Common Variable Immunodeficieny
+Sepsis
+Periodontal abscess
+Gestational diabetes + hyperlipidemia
+Anti-N-methyl-D-aspartate receptor encephalitis
+Atrial fibrillation
+Pemphigus vulgaris
+Orofacial granulomatosis
+Radiation enteritis
+Intrahepatic Cholangiocarcinoma
+Osteoporosis
+Cancer cachexia
+Lower respiratory tract infection
+Laryngotracheal stenosis
+Down syndrome
+Chronic mucocutaneous candidiasis
+Hyper IgE syndrome
+Acute cerbral infarction
+Biliary atresia
+Diabetic nephropathy
+Allergic rhinoconjunctivitis
+Diaper dermatitis
+Alopecia universalis
+Chronic pancreatitis
+Posttraumatic stress syndrome
+Hidradenitis suppurativa
+Idiopathic focal epilepsy
+Vogt-Koyagani-Harada disease
+Iron-deficiency anaemia
+Extrinsic black stain
+Meningococcal disease
+Neuro-Behcet's disease
+Miscarriage
+Huntington's Disease
+Cerebral autosomal dominant arteriopathy with subcortical infarcts and leukoencephalopathy
+Kaposi's sarcoma
+Ischemic stroke
+Wiskott-Aldrich syndrome
+Severe congenital neutropenia
+Vestibulodynia
+Hyperglycemia
+Antrochoanal polyps
+Primary immune thrombocytopenia
+Spleen deficiency syndrome
+Pulmonary arterial hypertension
+Acute fatty liver
+Excessive vomiting
+Chronic stress
+Acute lymphoblastic leukemia
+Biliary tract cancer
+Kidney stone with hypertension
+Bleeding gum
+Cystic fibrosis exacerbation
+Stevens-Johnson syndrome
+Pressure ulcers
+Genitourinary lichen sclerosus
+Folliculitis decalvans
+Nasolacrimal duct obstruction
+Chronic urticaria
+Migraine
+Idiopathic central precocious puberty
+Human end-stage renal disease
+Gastrointestinal follicular lymphoma
+Invasive colorectal cancer
+E-smoking
+Traumatic Brain Injury
+Oropharyngeal cancer
+Hypopharyngeal cancer
+Neisseria gonorrhoeae infection
+Dry eye syndrome
+Vulvodynia
+Normal weight obesity
+Fatigue
+Covid-19
+H1N1 Influenza
+Recurrent aphthous stomatitis 
+Cognitive impairment
+Sarcopenia
