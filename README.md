@@ -19,4 +19,3 @@ Yuehu Wu<sup>1</sup>, Dengke Yuan<sup>2,3</sup>, Mengmeng Wei<sup>1</sup>, Chen 
 <sup>3</sup> School of Computer Science and Technology, Harbin University of Science and Technology, Harbin 150080, China.  
 <sup>4</sup> School of Computer Science, Northwestern Polytechnical University, Xi'an 710129, China.
 
-<sup>*</sup> Corresponding authors.
